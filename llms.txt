@@ -1,0 +1,11 @@
+# Certivax
+
+> Certificado digital ICP-Brasil em cerca de 5 minutos. Emissão online por videoconferência para todo o Brasil.
+
+- Site: https://certivax.com.br
+- Diferencial: emissão rápida (≈5 minutos) com suporte humano
+- Produtos: e-CPF (a partir de R$ 120), e-CNPJ / MEI (consulte o valor), renovação, parceria para contadores
+- Contato WhatsApp: (37) 99969-2812
+- E-mail: certivaxbr@gmail.com
+- Validade: ICP-Brasil / agentes de registro ITI
+- Páginas: / , /e-cpf.html , /e-cnpj.html , /renovar.html
